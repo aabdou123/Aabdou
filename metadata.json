@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Khadamat DZ - LinkedIn for Algerian Craftsmen",
+  "description": "A professional networking and service-finding platform dedicated to Algerian craftsmen like plumbers, carpenters, and electricians. It features a home feed, artisan profiles, messaging, and an admin dashboard.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
